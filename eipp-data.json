@@ -39,13 +39,6 @@
   },
   "updateHistory": [
     {
-      "timestamp": "2026-12-23T20:50:43.719Z",
-      "source": "n8n-auto-monitor",
-      "description": "Lead, not applied to a card: The Robot Report headlines that Reliable Robotics achieved a major FAA milestone, without saying in the headline what the milestone is.",
-      "projectsAffected": [],
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BRldoMG1qUFFmMlo0ckJQbi1aZEpsd1l0R2E3anFBSEQ3ZWh0dTZ5MVdMMUR4YllsZ1l5ZE5TOWMydzZ6djFENWZLTXJYZGptSkN5dHVfOVF4Ml85eHc?oc=5"
-    },
-    {
       "timestamp": "2026-12-23T20:30:42.000Z",
       "source": "LAE editor",
       "projectsAffected": [
