@@ -2,19 +2,19 @@
   "meta": {
     "lastUpdated": "2026-12-23T13:00:01.139Z",
     "updatedBy": "n8n",
-    "version": 373,
+    "version": 374,
     "programAnnounced": "2026-03-09",
     "totalProjects": 8,
     "totalStates": 28,
     "firstOpsTarget": "First flight July 10, 2026",
     "globalOtaStatus": "First OTA July 9, 2026",
-    "bannerMessage": "Seven of the eight projects have flown under the program as of October 30, 2026. The Port Authority of New York and New Jersey has announced no eIPP flight. Participants bear their own costs.",
+    "bannerMessage": "Seven of the eight projects have flown under the program. The Port Authority of New York and New Jersey has announced no eIPP flight through December 20, 2026. Participants bear their own costs.",
     "summaryBlocks": [
       {
         "heading": "What Has Flown",
         "value": "7 of 8 Projects",
         "colorClass": "green",
-        "body": "Pennsylvania's team first, on July 10, 2026, then Utah, Louisiana, Texas, North Carolina, Albuquerque and Florida. Most flights used conventional-takeoff airplanes (BETA's ALIA CTOL, Cessna Caravans, Electra's EL2) or, in Texas, helicopters and fixed-wing aircraft. Louisiana's Elroy Air Chaparral flew with nobody on board, and Joby's S4 eVTOL flew beside BETA's ALIA in Florida. No announced flight has carried passengers."
+        "body": "Pennsylvania's team first, on July 10, 2026, then Utah, Louisiana, Texas, North Carolina, Albuquerque and Florida. Most flights used conventional-takeoff airplanes (BETA's ALIA CTOL, Cessna Caravans, Electra's EL2), and Texas also flew helicopters. Louisiana's Elroy Air Chaparral flew with nobody on board. Joby's eVTOL flew in Texas in September and in Florida on October 30 and November 4. No announced flight has carried passengers."
       },
       {
         "heading": "Cargo Signal",
@@ -27,10 +27,29 @@
         "value": "Participants Pay Their Own Way",
         "colorClass": "amber",
         "body": "The FAA's eIPP page says participants bear their own costs. Louisiana's announcement states no funding, Florida's selection came with no allocated federal money, and no dollar amount for Texas's Project Nexus appears in any TxDOT or FAA source. The program does not change the type certification clock for passenger aircraft."
+      },
+      {
+        "heading": "Passenger Timing",
+        "value": "Targeted for 2027",
+        "colorClass": "amber",
+        "body": "Joby's shareholder letter of November 4, 2026, says the FAA has indicated that carrying passengers under the program will require companies to be in substantial flight testing for type certification. Joby expects FAA pilot training and its own testing of those aircraft in the first half of 2027. AVweb reported on November 12, 2026, that Joby and Archer now target 2027 for their first U.S. passenger operations."
       }
-    ]
+    ],
+    "contentUpdated": "2026-12-23T20:30:42.000Z"
   },
   "updateHistory": [
+    {
+      "timestamp": "2026-12-23T20:30:42.000Z",
+      "source": "LAE editor",
+      "projectsAffected": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "description": "Cards for the Port Authority, Texas, Louisiana and Florida updated: Archer's purchase of Wisk completed on December 1, Joby's Orlando landing of November 4, BETA's Louisiana campaign with Bristow and Joby's eVTOL flights in Texas. Passenger timing added. The page now shows the last card edit and the last automatic check as two dates.",
+      "sourceUrl": "https://www.fdot.gov/info/co/news/2026/11042026/"
+    },
     {
       "timestamp": "2026-11-06T13:00:05.353Z",
       "source": "n8n-auto-monitor",
@@ -131,13 +150,13 @@
       "focus": "Passenger + Cargo",
       "keyOp": "12 operational concepts, including eVTOL passenger operations at the Manhattan heliport (FAA, March 9, 2026)",
       "otaStatus": "not published · no flight announced",
-      "milestone": "No eIPP flight announced through October 22, 2026. Joby flew JFK to three Manhattan heliports for nine days in April 2026, with no passengers, and called it a celebration of the selection.",
+      "milestone": "No eIPP flight announced through December 20, 2026. Joby flew JFK to three Manhattan heliports for nine days in April 2026, with no passengers, and called it a celebration of the selection.",
       "opsTarget": "Each participant committed to an eIPP flight within 90 days of signing its agreement (FAA)",
       "category": "passenger",
       "cargoFirst": false,
       "editorial": "",
       "editorialDate": "",
-      "notes": "The lead is the Port Authority of New York and New Jersey, a bi-state authority, not a state transportation department. The FAA's March 9, 2026, announcement placed the project 'across New England' and named Archer, BETA, Electra and Joby. The FAA's eIPP map of October 16, 2026, gives the area as New York, New Jersey, Delaware and Vermont and lists BETA, Electra and Joby, without Archer. The Port Authority's own release of April 1, 2026, adds Wisk, the New York City Economic Development Corporation and NJEDA as proposal partners and names JFK, LaGuardia and Newark Liberty. No FAA release through October 22, 2026, announces a flight under this project.",
+      "notes": "The lead is the Port Authority of New York and New Jersey, a bi-state authority, not a state transportation department. The FAA's March 9, 2026, announcement placed the project 'across New England' and named Archer, BETA, Electra and Joby. The FAA's eIPP map of October 16, 2026, gives the area as New York, New Jersey, Delaware and Vermont and lists BETA, Electra and Joby, without Archer. The Port Authority's own release of April 1, 2026, adds Wisk, the New York City Economic Development Corporation and NJEDA as proposal partners and names JFK, LaGuardia and Newark Liberty. No FAA or Transportation Department release through December 20, 2026, announces a flight under this project.",
       "links": [
         {
           "label": "FAA announcement, March 9, 2026",
@@ -187,17 +206,25 @@
       "focus": "Passenger + Medical and Cargo Logistics",
       "keyOp": "Project Nexus: phased testing from conventional aircraft to medical and cargo logistics to passenger air taxi flights across the Texas Triangle",
       "otaStatus": "not published · flying",
-      "milestone": "Project Nexus phase one launched at Fort Worth Alliance Airport on September 10, 2026, with helicopters and fixed-wing aircraft and no passengers (TxDOT).",
+      "milestone": "Project Nexus phase one launched at Fort Worth Alliance Airport on September 10, 2026, with no passengers (TxDOT). Joby flew its eVTOL across Dallas-Fort Worth in a week-long campaign that started the same day.",
       "opsTarget": "Passenger air taxi flights in the final phase, over the next three years (TxDOT)",
       "category": "passenger",
       "cargoFirst": false,
       "editorial": "",
       "editorialDate": "",
-      "notes": "TxDOT calls the project Project Nexus. Phase one, launched September 10, 2026, flies traditional aircraft such as helicopters and fixed-wing planes with no passengers. Later phases test medical and cargo logistics between rural facilities and medical centers in Austin and San Antonio, and the final phase carries passengers. Joby flew its own eVTOL demonstration campaign from its Fort Worth base the same week, and BETA says its first Texas flight under the program was an ALIA CTOL demonstration with Metro Aviation and Washington County EMS in Brenham in September 2026. No dollar amount appears in any TxDOT or FAA source. Wisk is subject to Archer's pending acquisition of Boeing's Wisk, Insitu and SkyGrid subsidiaries, announced August 10, 2026.",
+      "notes": "TxDOT calls the project Project Nexus. Phase one, launched September 10, 2026, flies traditional aircraft such as helicopters and fixed-wing planes with no passengers. Later phases test medical and cargo logistics between rural facilities and medical centers in Austin and San Antonio, and the final phase carries passengers. Joby flew its eVTOL under the program the same week, from its Fort Worth base to sites across the region and Dallas Fort Worth International Airport. BETA says its first Texas flight under the program was an ALIA CTOL demonstration with Metro Aviation and Washington County EMS in Brenham in September 2026. No dollar amount appears in any TxDOT or FAA source. Archer, also a Texas partner, completed its purchase of Wisk from Boeing on December 1, 2026, together with Insitu and SkyGrid (SEC filing).",
       "links": [
         {
           "label": "TxDOT: Project Nexus launch, September 10, 2026",
           "url": "https://www.txdot.gov/about/newsroom/statewide/air-taxi-testing-taking-flight-in-texas.html"
+        },
+        {
+          "label": "Joby: Texas eIPP flights, September 10, 2026",
+          "url": "https://www.jobyaviation.com/news/joby-launches-eipp-flights-in-texas"
+        },
+        {
+          "label": "SEC: Archer completes Wisk purchase",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm"
         },
         {
           "label": "FAA announcement, March 9, 2026",
@@ -378,17 +405,21 @@
       "focus": "Cargo + Offshore Personnel Transport",
       "keyOp": "Cargo and personnel flights over Gulf waters to energy industry locations, centered at Houma-Terrebonne Airport",
       "otaStatus": "not published · flying",
-      "milestone": "Elroy Air flew a week of autonomous, uncrewed Chaparral cargo flights from Houma-Terrebonne in late August 2026, the program's first remotely piloted flights (FAA, August 31).",
+      "milestone": "Elroy Air flew a week of autonomous, uncrewed Chaparral cargo flights from Houma-Terrebonne in late August 2026, the program's first remotely piloted flights (FAA, August 31). BETA and Bristow also flew a campaign between Houma, Lafayette and Lake Charles (BETA, no dates given).",
       "opsTarget": "Operations expand only after safety benchmarks are met and approvals secured (DOTD)",
       "category": "cargo",
       "cargoFirst": true,
       "editorial": "The Louisiana offshore energy project deserves close attention. Bristow Group, the operator partner, has been coordinating with the FAA on the Elroy Air Chaparral for over a year. When the helicopter industry's dominant offshore operator validates autonomous cargo as a viable replacement for manned supply runs, the cost calculus changes for every operator in the Gulf.",
       "editorialDate": "2026-03-18",
-      "notes": "DOTD calls the project LIFTOff Louisiana. Its launch announcement of August 27, 2026, names BETA and Elroy Air as aircraft developers, Bristow Group and Metro Aviation as operators, and Fletcher Technical Community College and Nicholls State University as workforce and research partners, and states no funding. The Chaparral flights carried ordinary offshore freight: medical supplies, spare parts, food and water. The FAA map of October 16, 2026, lists MSU and Teros among partners. No executed agreement had been published as of October 19, 2026, and the state's Vertiport Development Fund, created in 2024, has never been appropriated money.",
+      "notes": "DOTD calls the project LIFTOff Louisiana. Its launch announcement of August 27, 2026, names BETA and Elroy Air as aircraft developers, Bristow Group and Metro Aviation as operators, and Fletcher Technical Community College and Nicholls State University as workforce and research partners, and states no funding. The Chaparral flights carried ordinary offshore freight: medical supplies, spare parts, food and water. BETA's LIFTOff Louisiana page says that after the August 27 kickoff BETA and Bristow flew a campaign along the Gulf Coast between Houma-Terrebonne, Lafayette Regional and Lake Charles Regional airports, to show routes for onshore energy logistics. The page gives no flight dates. The FAA map of October 16, 2026, lists MSU and Teros among partners. No executed agreement had been published as of October 19, 2026, and the state's Vertiport Development Fund, created in 2024, has never been appropriated money.",
       "links": [
         {
           "label": "Elroy Air: first uncrewed eIPP flights",
           "url": "https://elroyair.com/company/news/press-releases/elroy-air-completes-first-autonomous-and-uncrewed-flights-under-eIPP"
+        },
+        {
+          "label": "BETA: LIFTOff Louisiana",
+          "url": "https://beta.team/eipp/louisiana"
         },
         {
           "label": "FAA announcement, March 9, 2026",
@@ -432,13 +463,13 @@
       "focus": "Multi-phase: Cargo, then Passenger, then Automation and Medical Response",
       "keyOp": "Statewide effort in three phases of operations focused on cargo delivery, passenger transportation, automation and medical response (FAA)",
       "otaStatus": "not published · flying",
-      "milestone": "Florida's eIPP flights began on October 30, 2026, when BETA's ALIA CX300 and Joby's S4 flew from Albert Whitted Airport in St. Petersburg to Tampa International (DOT, AIN). BETA reports 14 flights, nearly 700 nautical miles, in the Tampa and Orlando regions.",
+      "milestone": "Joby landed at a new vertipad at Orlando International Airport on November 4, 2026 (FDOT). Florida's eIPP flights began on October 30, 2026, when BETA's ALIA CX300 and Joby's S4 flew from St. Petersburg to Tampa International (DOT).",
       "opsTarget": "SunTrax first three phases due December 2026, opening year 2027 (FDOT business plan)",
       "category": "mixed",
       "cargoFirst": true,
       "editorial": "",
       "editorialDate": "",
-      "notes": "The DOT calls Florida the seventh location to launch under the program. BETA flies as a partner of FDOT with Republic Airways, Brickyard Connection and Metro Aviation, on routes that include St. Pete-Clearwater and Albert Whitted to Tampa, the path of the 1914 Jannus airline flight. BETA's CEO said on October 21 that its first Florida flights are noncommercial, with Part 135 revenue flights to follow. Joby also flew the S4 at FDOT's 775-acre SunTrax campus at Auburndale, where FDOT is building vertiports, and plans an Orlando stop. The DOT says FDOT and Electra will fly tests at several Central Florida sites in November. The selection came with no federal money, and the state's vertiport funding law carries no appropriation.",
+      "notes": "The DOT calls Florida the seventh location to launch under the program. BETA flies as a partner of FDOT with Republic Airways, Brickyard Connection and Metro Aviation, on routes that include St. Pete-Clearwater and Albert Whitted to Tampa, the path of the 1914 Jannus airline flight. BETA's CEO said on October 21 that its first Florida flights are noncommercial, with Part 135 revenue flights to follow. BETA reports 14 flights, nearly 700 nautical miles, in the Tampa and Orlando regions. Joby also flew the S4 at FDOT's 775-acre SunTrax campus at Auburndale, where FDOT is building vertiports. FDOT calls Joby's Orlando landing of November 4 the state's second test flight in its series. The DOT said on October 30 that FDOT and Electra planned tests at several Central Florida sites in November, and LAE found no report of those flights through December 23, 2026. The selection came with no federal money, and the state's vertiport funding law carries no appropriation.",
       "links": [
         {
           "label": "DOT announcement, October 30, 2026",
@@ -449,8 +480,8 @@
           "url": "https://investors.beta.team/news-events/press-releases/detail/122/beta-completes-14-all-electric-flights-across-florida-under-u-s-dot-and-faas-evtol-integration-pilot-program"
         },
         {
-          "label": "AIN: Joby and Beta kick off Florida eIPP flights",
-          "url": "https://www.ainonline.com/aviation-news/futureflight/2026-10-30/joby-and-beta-kick-florida-eipp-flights"
+          "label": "FDOT: Orlando vertipad landing, November 4, 2026",
+          "url": "https://www.fdot.gov/info/co/news/2026/11042026/"
         },
         {
           "label": "FAA announcement, March 9, 2026",
